@@ -1,0 +1,71 @@
+**"sregionprotector.*"** default: false
+# Commands
+**"sregionprotector.command.*"** default: false
+
+**sregionprotector.command.pos1** default: true
+
+**sregionprotector.command.pos2** default: true
+
+**sregionprotector.command.wand** default: true
+
+**sregionprotector.command.create** default: true
+
+**sregionprotector.command.list** default: true
+
+**sregionprotector.command.remove** default: true
+
+**sregionprotector.command.addmember** default: true
+
+**sregionprotector.command.addowner** default: true
+
+**sregionprotector.command.removeowner** default: true
+
+**sregionprotector.command.removemember** default: true
+
+**sregionprotector.command.flag** default: true
+
+**sregionprotector.command.info** default: true
+
+**sregionprotector.command.teleport** default: true
+
+**sregionprotector.command.buy** default: true
+
+**sregionprotector.command.size** default: true
+
+# Region
+**"sregionprotector.region.*"** default: op
+## Size
+**"sregionprotector.region.size.*"** default: op
+
+**sregionprotector.region.size.CONFIG_PARAMETERS** default: op
+## Amount
+**"sregionprotector.region.amount.*"** default: op
+**sregionprotector.region.amount.CONFIG_PAREMETERS** default: op
+## Flags
+**"sregionprotector.region.flag.*"** default: op
+
+**sregionprotector.region.flag.build** default: op
+
+**sregionprotector.region.flag.interact** default: true
+
+**sregionprotector.region.flag.use** default: true
+
+**sregionprotector.region.flag.pvp** default: op
+
+**sregionprotector.region.flag.tnt** default: op
+
+**sregionprotector.region.flag.lighter** default: op
+
+**sregionprotector.region.flag.magic_item_use** default: op
+
+**sregionprotector.region.flag.heal** default: op
+
+**sregionprotector.region.flag.invincible** default: op
+
+**sregionprotector.region.flag.teleport** default: op
+
+**sregionprotector.region.flag.sell** default: true
+
+**sregionprotector.region.flag.potion_launch** default: true
+
+**sregionprotector.region.flag.move** default: op
