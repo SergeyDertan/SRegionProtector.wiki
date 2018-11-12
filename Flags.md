@@ -1,9 +1,12 @@
 # Build
-**Place and break block**
+**Place and break blocks**
+**All members and owners can place and break block in spite of flag state**
 # Interact
 **Any block interacts**
+**All members and owners can interact with region in spite of flag state**
 # Use
 **Interaction with chests and doors**
+**All members and owners can interact with region in spite of flag state**
 # PVP
 **Dealing damage to other players**
 # Explode
@@ -16,7 +19,9 @@
 **Setting teleport position inside of region**
 # Sell
 **Selling region. Currently not implemented**
+**Only creator can sell region**
 # Potion launch
 # Move
 **Preventing moving inside region**
+**All members and owners can move inside of region in spite of flag state**
 **Disabled by default because may cause lags**
