@@ -1,22 +1,22 @@
 # Build
-Place and break block
+**Place and break block**
 # Interact
-Any block interacts
+**Any block interacts**
 # Use
-Interaction with chests and doors
+**Interaction with chests and doors**
 # PVP
-Dealing damage to other players
+**Dealing damage to other players**
 # Explode
-Any kind of explosion
+**Any kind of explosion**
 # Heal
-Healing inside of region. Currently not implemented
+**Healing inside of region. Currently not implemented**
 # Invincible
-Preventing players from taking any kind of damage
+**Preventing players from taking any kind of damage**
 # Teleport
-Setting teleport position inside of region
+**Setting teleport position inside of region**
 # Sell
-Selling region. Currently not implemented
+**Selling region. Currently not implemented**
 # Potion launch
 # Move
-Preventing moving inside region
-Disabled by default because may cause lags
+**Preventing moving inside region**
+**Disabled by default because may cause lags**
