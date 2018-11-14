@@ -71,3 +71,5 @@
 **sregionprotector.region.flag.move** default: op
 
 **sregionprotector.region.flag.leave_decay** default: op
+
+**sregionprotector.region.flag.item_drop** default: op
