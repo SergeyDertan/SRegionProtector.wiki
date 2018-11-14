@@ -25,3 +25,5 @@
 **Preventing moving inside region**
 **All members and owners can move inside of region in spite of flag state**
 **Disabled by default because may cause lags**
+# Leave decay
+**Preventing leave decay**
