@@ -69,3 +69,5 @@
 **sregionprotector.region.flag.potion_launch** default: true
 
 **sregionprotector.region.flag.move** default: op
+
+**sregionprotector.region.flag.leave_decay** default: op
