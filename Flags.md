@@ -1,3 +1,4 @@
+## [Flags Permissions](https://github.com/SergeyDertan/SRegionProtector/wiki/Permissions#flags)
 # Build
 **Place and break blocks**
 **All members and owners can place and break block in spite of flag state**
