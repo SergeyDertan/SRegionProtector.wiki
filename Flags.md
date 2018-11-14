@@ -27,3 +27,5 @@
 **Disabled by default because may cause lags**
 # Leave decay
 **Preventing leave decay**
+# Item drop
+**Preventing item drop**
