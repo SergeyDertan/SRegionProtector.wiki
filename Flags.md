@@ -13,7 +13,7 @@
 # Explode
 **Any kind of explosion**
 # Heal
-**Healing inside of region. Currently not implemented**
+**Healing inside of region each second for 3HP**
 # Invincible
 **Preventing players from taking any kind of damage**
 # Teleport
@@ -30,3 +30,9 @@
 **Preventing leave decay**
 # Item drop
 **Preventing item drop**
+# Send chat
+**Preventing player from sending chat messages**
+# Receive chat
+**Preventing player from receiving chat messages**
+# Health regen
+##Preventing player from health regenerating**
