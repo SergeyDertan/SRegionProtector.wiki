@@ -73,3 +73,9 @@
 **sregionprotector.region.flag.leave_decay** default: op
 
 **sregionprotector.region.flag.item_drop** default: op
+
+**sregionprotector.region.flag.send_chat** default: op
+
+**sregionprotector.region.flag.receive_chat** default: op
+
+**sregionprotector.region.flag.health_regen** default: op
