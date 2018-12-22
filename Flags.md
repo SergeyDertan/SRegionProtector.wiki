@@ -36,3 +36,7 @@
 **Preventing player from receiving chat messages**
 # Health regen
 ##Preventing player from health regenerating**
+# Mob damage
+##Stop entities from dealing damage to players**
+# Mob spawn
+##Disable mob, animals & water animals spawn**
