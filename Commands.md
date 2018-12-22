@@ -1,3 +1,4 @@
+**/rg** - just an alias for all the other commands
 # Region creation
 **/wand** - get wand for region selecting
 
@@ -24,3 +25,5 @@
 **/rgaremovemember [REGION] [PLAYER]** - remove member from the region
 
 **/rgaremoveowner [REGION] [PLAYER]** - remove owner from the region
+##Admin
+**/rgsave** - save chunks and regions manually
