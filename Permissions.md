@@ -32,6 +32,8 @@
 
 **sregionprotector.command.size** default: true
 
+**sregionprotector.command.save** default: op
+
 # Region
 **"sregionprotector.region.*"** default: op
 ## Size
