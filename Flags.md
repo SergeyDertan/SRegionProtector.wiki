@@ -22,6 +22,7 @@
 **Selling region. Currently not implemented**
 **Only creator can sell region**
 # Potion launch
+**Preventing players from throwing potions**
 # Move
 **Preventing moving inside region**
 **All members and owners can move inside of region in spite of flag state**
