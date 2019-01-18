@@ -46,7 +46,7 @@
 # Redstone
 **Disabling any redstone updates inside of region**
 # Enderpearl
-** Preventing players who`s not a region members from teleporting inside of region with enderpearl**
+**Preventing players who`s not a region members from teleporting inside of region with enderpearl**
 # Explodeblockbreak
 **Preventing any explodes from breaking any blocks in region**
 # Liquidflow
