@@ -2,6 +2,16 @@
 # Region creation
 **/wand** - get wand for region selecting
 
+**/rgexpand [SIZE] [UP/DOWN]** - expanding region up or down
+
+**/rgsize** - check selected area size(not a existing region)
+
+**/rgshowborder** - show selected area borders by sending fake blocks(border block can be changed at config)
+
+**/rgselect** - show region`s borders
+
+**/rgremoveborders** - remove border`s created by 'select' or 'showborder' commands
+
 **/pos1** - select first region position
 
 **/pos2** - select second region position
