@@ -42,12 +42,12 @@
 # Mob spawn
 **Disable mob, animals & water animals spawn**
 # Crops destroy 
-**Preventing players who`s not a region members from destroying crops by jumping on it(its useless if interact flag enabled)
+**Preventing players who`s not a region members from destroying crops by jumping on it(its useless if interact flag enabled)**
 # Redstone
-**Disabling any redstone updates inside of region
+**Disabling any redstone updates inside of region**
 # Enderpearl
-** Preventing players who`s not a region members from teleporting inside of region with enderpearl
+** Preventing players who`s not a region members from teleporting inside of region with enderpearl**
 # Explodeblockbreak
-** Preventing any explodes from breaking any blocks in region
+**Preventing any explodes from breaking any blocks in region**
 # Liquidflow
-** Preventing water and lava from flowing into region while lava and water and spilled in region still will flow
+**Preventing water and lava from flowing into region while lava and water and spilled in region still will flow**
