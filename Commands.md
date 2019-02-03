@@ -2,15 +2,15 @@
 # Region creation
 **/wand** - get wand for region selecting
 
-**/rgexpand [SIZE] [UP/DOWN]** - expanding region up or down
+**/rg expand [SIZE] [UP/DOWN]** - expanding region up or down
 
-**/rgsize** - check selected area size(not a existing region)
+**/rg size** - check selected area size(not a existing region)
 
-**/rgshowborder** - show selected area borders by sending fake blocks(border block can be changed at config)
+**/rg showborder** - show selected area borders by sending fake blocks(border block can be changed at config)
 
-**/rgselect** - show region`s borders
+**/rg select** - show region`s borders
 
-**/rgremoveborders** - remove border`s created by 'select' or 'showborder' commands
+**/rg removeborders** - remove border`s created by 'select' or 'showborder' commands
 
 **/pos1** - select first region position
 
@@ -18,22 +18,22 @@
 
 **/rgcreate [NAME]** - create region
 # Region managing
-**/rgflag [REGION] [FLAG] [STATE]** - change the region flag state
+**/rg flag [REGION] [FLAG] [STATE]** - change the region flag state
 
-**/rginfo [REGION] (optional)** - show all region information
+**/rg info [REGION] (optional)** - show all region information
 
-**/rglist** - show your regions or region in which you are a member or owner
+**/rg list** - show your regions or region in which you are a member or owner
 
-**/rgremove [REGION]** - remove region
+**/rg remove [REGION]** - remove region
 
-**/rgtp** - teleport to a region with enabled teleport flag
+**/rg tp** - teleport to a region with enabled teleport flag
 ## Groups
-**/rgaddowner [REGION] [PLAYER]** - add owner to the region
+**/rg addowner [REGION] [PLAYER]** - add owner to the region
 
-**/rgaddmember [REGION] [PLAYER]** - add member to the region
+**/rg addmember [REGION] [PLAYER]** - add member to the region
 
-**/rgaremovemember [REGION] [PLAYER]** - remove member from the region
+**/rg aremovemember [REGION] [PLAYER]** - remove member from the region
 
-**/rgaremoveowner [REGION] [PLAYER]** - remove owner from the region
+**/rg aremoveowner [REGION] [PLAYER]** - remove owner from the region
 ##Admin
-**/rgsave** - save chunks and regions manually
+**/rg save** - save chunks and regions manually
