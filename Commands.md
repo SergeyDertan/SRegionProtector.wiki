@@ -12,11 +12,11 @@
 
 **/rg removeborders** - remove border`s created by 'select' or 'showborder' commands
 
-**/pos1** - select first region position
+**/rg pos1** - select first region position
 
-**/pos2** - select second region position
+**/rg pos2** - select second region position
 
-**/rgcreate [NAME]** - create region
+**/rg create [NAME]** - create region
 # Region managing
 **/rg flag [REGION] [FLAG] [STATE]** - change the region flag state
 
@@ -36,4 +36,4 @@
 
 **/rg aremoveowner [REGION] [PLAYER]** - remove owner from the region
 ##Admin
-**/rg save** - save chunks and regions manually
+**/rg save** - regions manually
