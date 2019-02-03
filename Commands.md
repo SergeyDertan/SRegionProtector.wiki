@@ -32,8 +32,8 @@
 
 **/rg addmember [REGION] [PLAYER]** - add member to the region
 
-**/rg aremovemember [REGION] [PLAYER]** - remove member from the region
+**/rg removemember [REGION] [PLAYER]** - remove member from the region
 
-**/rg aremoveowner [REGION] [PLAYER]** - remove owner from the region
+**/rg removeowner [REGION] [PLAYER]** - remove owner from the region
 ##Admin
 **/rg save** - regions manually
