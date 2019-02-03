@@ -1,4 +1,4 @@
-**/rg** - just an alias for all the other commands
+**/rg & /region** - just an alias for all the other commands
 # Region creation
 **/wand** - get wand for region selecting
 
