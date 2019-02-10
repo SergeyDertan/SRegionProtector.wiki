@@ -37,3 +37,6 @@
 **/rg removeowner [REGION] [PLAYER]** - remove owner from the region
 ##Admin
 **/rg save** - regions manually
+##Purchase
+**/rg sell [REGION] [PRICE]** - sell region which cant overlap with other regions
+**/rg removefromsale [REGION]** - remove region from sale
