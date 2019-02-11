@@ -6,6 +6,10 @@
 
 **sregionprotector.command.pos2** default: true
 
+**sregionprotector.command.lpos1** default: true
+
+**sregionprotector.command.lpos2** default: true
+
 **sregionprotector.command.wand** default: true
 
 **sregionprotector.command.create** default: true
