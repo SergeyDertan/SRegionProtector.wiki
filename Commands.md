@@ -12,9 +12,9 @@
 
 **/rg removeborders** - remove border`s created by 'select' or 'showborder' commands
 
-**/rg pos1** - select first region position
+**/rg pos1/pos2** - select first/second region`s position
 
-**/rg pos2** - select second region position
+**/rg lpos1/lpso2** - select first/second region`s position at the block you are looking at
 
 **/rg create [NAME]** - create region
 # Region managing
