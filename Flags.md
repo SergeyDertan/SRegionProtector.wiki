@@ -51,3 +51,9 @@
 **Preventing any explodes from breaking any blocks in region**
 # Liquidflow
 **Preventing water and lava from flowing into region. Water spilled inside of region will flow**
+
+# Fire
+**Prevents block burning and fire spread
+
+# Lightning strike
+**Prevents lightning from striking inside of region
