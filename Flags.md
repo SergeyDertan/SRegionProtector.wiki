@@ -50,4 +50,4 @@
 # Explodeblockbreak
 **Preventing any explodes from breaking any blocks in region**
 # Liquidflow
-**Preventing water and lava from flowing into region while lava and water and spilled in region still will flow**
+**Preventing water and lava from flowing into region. Water spilled inside of region will flow**
