@@ -85,3 +85,23 @@
 **sregionprotector.region.flag.receive_chat** default: op
 
 **sregionprotector.region.flag.health_regen** default: op
+
+**sregionprotector.region.flag.mob_spawn** default: op
+
+**sregionprotector.region.flag.mob_damage** default: op
+
+**sregionprotector.region.flag.crops_destroy** default: op
+
+**sregionprotector.region.flag.redstone** default: op
+
+**sregionprotector.region.flag.ender_pearl** default: op
+
+**sregionprotector.region.flag.explode_block_break** default: op
+
+**sregionprotector.region.flag.liquid_flow** default: op
+
+**sregionprotector.region.flag.fire** default: op
+
+**sregionprotector.region.flag.lightning_strike** default: op
+
+**sregionprotector.region.flag.chest_access** default: op
