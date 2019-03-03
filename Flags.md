@@ -55,3 +55,5 @@
 **Prevents block burning and fire spread**
 # Lightning strike
 **Prevents lightning from striking inside of region**
+# Chest access
+**Prevents non members from opening chests, ender chests and trapped chests**
