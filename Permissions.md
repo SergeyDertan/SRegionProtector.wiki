@@ -50,7 +50,9 @@
 ## Flags
 **"sregionprotector.region.flag.*"** default: op
 
-**sregionprotector.region.flag.build** default: op
+**sregionprotector.region.flag.place** default: op
+
+**sregionprotector.region.flag.break** default: op
 
 **sregionprotector.region.flag.interact** default: true
 
