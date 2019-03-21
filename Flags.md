@@ -21,7 +21,7 @@
 # Teleport
 **Setting teleport position inside of region**
 # Sell
-**Selling region. Currently not implemented**
+**Selling region.**
 **Only creator can sell region**
 # Potion launch
 **Preventing players from throwing potions**
