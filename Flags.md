@@ -59,3 +59,5 @@
 **Prevents lightning from striking inside of region**
 # Chest access
 **Prevents non members from opening chests, ender chests and trapped chests**
+# Chunk loader
+**Will keep chunks loaded if level loaded**
