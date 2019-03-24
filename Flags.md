@@ -61,3 +61,5 @@
 **Prevents non members from opening chests, ender chests and trapped chests**
 # Chunk loader
 **Will keep chunks loaded if level loaded**
+# Smart doors
+**Allow players which lives in the region(or have admin permission) to open iron doors without redstone, and open all types of doors as double doors**
