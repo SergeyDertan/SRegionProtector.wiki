@@ -27,6 +27,8 @@
 **/rg remove [REGION]** - remove region
 
 **/rg tp** - teleport to a region with enabled teleport flag
+
+**/rg gui** - pen region`s GUI
 ## Groups
 **/rg addowner [REGION] [PLAYER]** - add owner to the region
 
