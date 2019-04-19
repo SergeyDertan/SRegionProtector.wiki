@@ -112,8 +112,10 @@
 
 **sregionprotector.region.flag.chunk_loader** default: op
 
-**sregionprotector.region.flag.smart_doors** default: op
+**sregionprotector.region.flag.smart_doors** default: true
 
 **sregionprotector.region.flag.minefarm** default: op
 
 **sregionprotector.region.flag.fall_damage** default: op
+
+**sregionprotector.region.flag.nether_portal** default: op
