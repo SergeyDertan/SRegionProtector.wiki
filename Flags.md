@@ -65,3 +65,5 @@
 **Allow players which lives in the region(or have admin permission) to open iron doors without redstone, and open all types of doors as double doors**
 # Fall damage
 **Prevent players from taking fall damage**
+# Nether portal
+**Prevent nether portal from spawning in region. Already spawned portal will work**
