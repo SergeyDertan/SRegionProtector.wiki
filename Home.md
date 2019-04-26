@@ -9,7 +9,7 @@
 * Lots of [flags](https://github.com/SergeyDertan/SRegionProtector/wiki/Flags)
 * [Priority system](https://github.com/SergeyDertan/SRegionProtector/wiki/Priority-system) allows creating pvp areas, auto mines etc
 * Multi-world support
-* [https://github.com/SergeyDertan/SRegionProtector/wiki/Data-providers](SQLite, MySQL, PostgreSQL and YAML provider support)
+* [SQLite, MySQL, PostgreSQL and YAML provider support](https://github.com/SergeyDertan/SRegionProtector/wiki/Data-providers)
 * Collision detection prevents regions from overlapping(if regions belongs to the same player they can overlap)
 * Limit region size, can be edited in config
 * Limit region amount, can be edited in config
