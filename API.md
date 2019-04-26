@@ -1,21 +1,23 @@
 Maven dependency
-> <repositories>
-      <repository>
-          <id>SRegionProtector-master</id>
-          <url>https://raw.github.com/SergeyDertan/SRegionProtector/mvn-repo/</url>
-          <snapshots>
-              <enabled>true</enabled>
-              <updatePolicy>always</updatePolicy>
-          </snapshots>
-      </repository>
-  </repositories>
-  <dependencies>
-      <dependency>
-          <groupId>sergeydertan.sregionprotector</groupId>
-          <artifactId>SRegionProtector</artifactId>
-          <version>LATEST</version>
-      </dependency>
-  </dependencies>
+```
+<repositories>
+    <repository>
+        <id>SRegionProtector-master</id>
+        <url>https://raw.github.com/SergeyDertan/SRegionProtector/mvn-repo/</url>
+        <snapshots>
+            <enabled>true</enabled>
+            <updatePolicy>always</updatePolicy>
+        </snapshots>
+    </repository>
+</repositories>
+<dependencies>
+    <dependency>
+        <groupId>sergeydertan.sregionprotector</groupId>
+        <artifactId>SRegionProtector</artifactId>
+        <version>LATEST</version>
+    </dependency>
+</dependencies>
+```
 To use API methods you need to get main class instance with
 SRegionProtectorMain api = SRegionProtectorMain.getInstance()
 ## Get region by name
