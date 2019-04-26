@@ -13,4 +13,7 @@
 * Limit region size, can be edited in config
 * Limit region amount, can be edited in config
 * Selecting region with wand, /pos and /lpos(select aregion by looking at block) commands
-* Lots of settings for admins, 
+* Lots of settings for admins: customize default region`s flags, enable and disable flags globally, edit messages and much more
+* Multi-language support. Currently available english and russian, but you can add your own by editing config
+* Regions selling if EconomyAPI installed
+* [CreeperFace`s PlaceholderAPI support](https://github.com/SergeyDertan/SRegionProtector/wiki/Placeholders)
