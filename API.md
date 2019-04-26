@@ -19,3 +19,4 @@ You need to override:
 * getItems(Region currentUIRegion, int pageNumber) - create items for the page, see default pages for example; 
 you can add navigators (next page, refresh, prevous page) with Page.addNavigators(Collection<Item> youItems);
 also you need mark items as a ui items by calling Page.prepareItems(Collection<Item> youItems, int pageNumber)
+if you want to make you own default pages you can modify Page.PAGES
