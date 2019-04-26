@@ -65,5 +65,7 @@
 **Allow players which lives in the region(or have admin permission) to open iron doors without redstone, and open all types of doors as double doors**
 # Fall damage
 **Prevent players from taking fall damage**
+# Minefarm
+**Allows to breaking all types of ore, useful while creating automines and while main region doesn`t containg ores**
 # Nether portal
 **Prevent nether portal from spawning in region. Already spawned portal will work**
