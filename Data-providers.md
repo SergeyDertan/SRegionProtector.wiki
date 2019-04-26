@@ -1,5 +1,6 @@
 SRegionProtector supports 4 data providers
 You can easily copy all the region from one provider to another using /rg migrate command
+
 **Plugin files located at SERVER_FOLDER/Sergey_Dertan_Plugins/SRegionProtector/**
 **plugin_path = SERVER_FOLDER/Sergey_Dertan_Plugins/SRegionProtector/**
 ## MySQL
