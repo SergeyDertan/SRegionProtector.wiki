@@ -11,3 +11,4 @@ Creator has full control of region:
 * Removing region
 * Changing flags
 * Removing and adding members
+* Changing region`s priority
