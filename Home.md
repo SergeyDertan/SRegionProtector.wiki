@@ -7,3 +7,10 @@
 **Features** SRegionProtector including lots of features which helps players and admins a lot. This includes:
 * [Form and chest UI](https://github.com/SergeyDertan/SRegionProtector/wiki/UI)
 * Lots of [flags](https://github.com/SergeyDertan/SRegionProtector/wiki/Flags)
+* [Priority system](https://github.com/SergeyDertan/SRegionProtector/wiki/Priority-system)
+* Multi-world support
+* Collision detection prevents regions from overlapping(if regions belongs to the same player they can overlap)
+* Limit region size, can be edited in config
+* Limit region amount, can be edited in config
+* Selecting region with wand, /pos and /lpos(select aregion by looking at block) commands
+* Lots of settings for admins, 
