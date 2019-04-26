@@ -1,6 +1,7 @@
 Maven dependency
 <details>
 <summary>Maven dependency</summary>
+
 ```
 <repositories>
     <repository>
