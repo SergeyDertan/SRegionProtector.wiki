@@ -1,6 +1,6 @@
 Maven dependency
+<details>
 <summary>Maven dependency</summary>
-
 ```
 <repositories>
     <repository>
@@ -20,6 +20,7 @@ Maven dependency
     </dependency>
 </dependencies>
 ```
+</details>
 To use API methods you need to get main class instance with
 SRegionProtectorMain api = SRegionProtectorMain.getInstance()
 ## Get region by name
