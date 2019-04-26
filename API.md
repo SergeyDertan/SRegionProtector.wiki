@@ -24,10 +24,13 @@ Maven dependency
 </details>
 To use API methods you need to get main class instance with
 SRegionProtectorMain api = SRegionProtectorMain.getInstance()
+
 ## Get region by name
 >api.getRegionManager().getRegion(String name)
 
 return region instance or null
+## Add command to /rg
+>api.getMainCommand().registerCommand(Command youCommand)
 ## Get region by pos
 >api.getChunkManager().getRegion(Vector3 pos, String levelName)
 
@@ -37,6 +40,7 @@ return region instance or null
 return true if region overlapping
 ## Working with flags
 Custom flags not supported
+
 see RegionFlags class
 ## Adding custom pages to chest UI
 Page.addPage(Page page)
