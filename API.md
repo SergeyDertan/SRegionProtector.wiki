@@ -1,9 +1,11 @@
 To use API method you need to get main class instance with
 SRegionProtectorMain api = SRegionProtectorMain.getInstance()
 ## Get region by name
-api.getRegionManager().getRegion(String name), return region instance or null
+>api.getRegionManager().getRegion(String name)
+return region instance or null
 ## Get region by pos
-api.getChunkManager().getRegion(Vector3 pos, String levelName), return region instance or null
+>api.getChunkManager().getRegion(Vector3 pos, String levelName)
+return region instance or null
 ## Check overlapping
 api.getRegionManager().checkOverlap(Vector3 pos1, Vector3 pos2, String level, String creator, boolean checkSellFlag, Region self)
 ## Working with flags
