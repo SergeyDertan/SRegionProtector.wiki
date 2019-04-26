@@ -1,4 +1,4 @@
-To use API method you need to get main class instance with
+To use API methods you need to get main class instance with
 SRegionProtectorMain api = SRegionProtectorMain.getInstance()
 ## Get region by name
 >api.getRegionManager().getRegion(String name)
