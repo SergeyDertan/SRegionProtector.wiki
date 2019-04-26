@@ -28,7 +28,7 @@
 
 **/rg tp** - teleport to a region with enabled teleport flag
 
-**/rg gui** - pen region`s GUI
+**/rg gui** - open region`s GUI
 ## Groups
 **/rg addowner [REGION] [PLAYER]** - add owner to the region
 
