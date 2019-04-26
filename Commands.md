@@ -8,7 +8,7 @@
 
 **/rg showborder** - show selected area borders by sending fake blocks(border block can be changed at config)
 
-**/rg select** - show region`s borders
+**/rg select [REGION]** - show region`s borders
 
 **/rg removeborders** - remove border`s created by 'select' or 'showborder' commands
 
@@ -18,17 +18,17 @@
 
 **/rg create [NAME]** - create region
 # Region managing
-**/rg flag [REGION] [FLAG] [STATE]** - change the region flag state
+**/rg flag [REGION] [FLAG] [STATE(allow/deny)]** - change the region flag state
 
-**/rg info [REGION] (optional)** - show all region information
+**/rg info [REGION(optional)]** - show all region information
 
-**/rg list** - show your regions or region in which you are a member or owner
+**/rg list [owner/member/creator]** - show regions in which you are a member, owner or creator
 
 **/rg remove [REGION]** - remove region
 
-**/rg tp** - teleport to a region with enabled teleport flag
+**/rg tp [REGION]** - teleport to a region with enabled teleport flag
 
-**/rg gui** - open region`s GUI
+**/rg gui [REGION(optional)]** - open region`s GUI
 ## Groups
 **/rg addowner [REGION] [PLAYER]** - add owner to the region
 
@@ -38,7 +38,7 @@
 
 **/rg removeowner [REGION] [PLAYER]** - remove owner from the region
 ##Admin
-**/rg save** - regions manually
+**/rg save** - save regions manually
 ##Purchase
 **/rg sell [REGION] [PRICE]** - sell region which cant overlap with other regions
 **/rg removefromsale [REGION]** - remove region from sale
