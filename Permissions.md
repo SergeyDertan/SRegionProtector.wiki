@@ -43,10 +43,12 @@
 ## Size
 **"sregionprotector.region.size.*"** default: op
 
-**sregionprotector.region.size.CONFIG_PARAMETERS** default: op
+Allows creating regions with any size
+
+**sregionprotector.region.size.DESIRED_SIZE**
 ## Amount
 **"sregionprotector.region.amount.*"** default: op
-**sregionprotector.region.amount.CONFIG_PAREMETERS** default: op
+**sregionprotector.region.amount.DESIRED_AMOUNT**
 ## Flags
 **"sregionprotector.region.flag.*"** default: op
 
