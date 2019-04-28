@@ -46,6 +46,15 @@ Multithreaded data loading for the yaml provider, may boost loading speed if you
 >multithreaded-loading-threads: -1
 
 Thread pool size, -1 means that all available threads will be used
+## Active flags
+> active-flags: flag: value(true/false)
+
+If flag disabled here, it won`t work at all, even if enabled in region
+
+##Display
+> display: flag: value(true/false)
+
+Sets if flag status will be displayed while using /rg info command
 ## Border block
 > border-blocks: "20"
 
@@ -94,3 +103,26 @@ If enabled, after adding new flags to the plugin all old regions which not conta
 Sets UI type, cuz only one UI type can be active at the one time
 
 See [UI](https://github.com/SergeyDertan/SRegionProtector/wiki/UI)
+# Region-settings.yml
+## Default flags
+> default-flags: flag: value(true/false)
+
+Default flag value for the region while created
+## Need message
+> need-message: value(true/false)
+
+Sets if flag needs message when is works
+
+All messages in the lang file (region.protected.FLAG_NAME)
+## Region name
+> max-region-name-length: 10
+
+Max region name length
+> min-region-name-length: 3
+
+Min region name length
+## Heal flag
+> heal-flag-heal-delay: 40
+
+in ticks (1 second = 20 ticks)
+> heal-flag-heal-amount: 3
