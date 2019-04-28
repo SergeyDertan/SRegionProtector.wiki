@@ -13,4 +13,4 @@ Only one UI type can be active at the same time
 
 Default UI type is chest
 
-To change UI type change config.yml "gui-type"
+See [Configuration#gui](https://github.com/SergeyDertan/SRegionProtector/wiki/Configuration#gui-type)
