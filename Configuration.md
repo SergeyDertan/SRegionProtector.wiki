@@ -126,3 +126,7 @@ Min region name length
 
 in ticks (1 second = 20 ticks)
 > heal-flag-heal-amount: 3
+## Protected message type
+> protected-message-type: "message"
+
+region.protected.FLAG message type (message, tip, popup)
