@@ -130,3 +130,7 @@ in ticks (1 second = 20 ticks)
 > protected-message-type: "message"
 
 region.protected.FLAG message type (message, tip, popup)
+## Max borders
+> max-borders-amount: 300
+
+set how much blocks can be sent by /rg select or /rg showborder commands
