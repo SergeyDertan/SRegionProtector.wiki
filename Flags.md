@@ -71,3 +71,7 @@
 **Prevent nether portal from spawning in region. Already spawned portal will work**
 # Frame item drop
 **Prevents non members from being able to drop item from frame**
+# Bucket empty
+**Prevents players from spilling any liquids**
+# Bucket fill
+**Prevents filling buckets**
