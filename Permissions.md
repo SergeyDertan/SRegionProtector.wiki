@@ -121,3 +121,7 @@ Allows creating regions with any size
 **sregionprotector.region.flag.fall_damage** default: op
 
 **sregionprotector.region.flag.nether_portal** default: op
+
+**sregionprotector.region.flag.bucket_fill** default: op
+
+**sregionprotector.region.flag.bucket_empty** default: op
