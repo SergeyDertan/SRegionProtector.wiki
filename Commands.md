@@ -29,6 +29,8 @@
 **/rg tp [REGION]** - teleport to a region with enabled teleport flag
 
 **/rg gui [REGION(optional)]** - open region`s GUI
+
+**/rg copyflags** - copy flags from one region to another
 ## Groups
 **/rg addowner [REGION] [PLAYER]** - add owner to the region
 
