@@ -14,7 +14,7 @@
 
 **/rg pos1/pos2** - select first/second region`s position
 
-**/rg lpos1/lpso2** - select first/second region`s position at the block you are looking at
+**/rg lpos1/lpos2** - select first/second region`s position at the block you are looking at
 
 **/rg create [NAME]** - create region
 # Region managing
