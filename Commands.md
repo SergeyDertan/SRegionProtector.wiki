@@ -30,7 +30,7 @@
 
 **/rg gui [REGION(optional)]** - open region`s GUI
 
-**/rg copyflags** - copy flags from one region to another
+**/rg copyflags [SOURCE] [DESTINATION]** - copy flags from one region to another
 ## Groups
 **/rg addowner [REGION] [PLAYER]** - add owner to the region
 
