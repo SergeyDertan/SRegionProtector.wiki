@@ -125,3 +125,5 @@ Allows creating regions with any size
 **sregionprotector.region.flag.bucket_fill** default: op
 
 **sregionprotector.region.flag.bucket_empty** default: op
+
+**sregionprotector.region.flag.block_fall** default: op
